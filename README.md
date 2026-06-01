@@ -1,4 +1,4 @@
-## Hi there 👋
+## My name is Jude Trevis
 
 <!--
 **BHASVIC-judetrevis25/BHASVIC-judetrevis25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
