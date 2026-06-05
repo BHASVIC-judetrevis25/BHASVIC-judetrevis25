@@ -1,5 +1,7 @@
-## My name is Jude Trevis
-
+## My name is Jude Trevis.
+## I am currently working towards an A Level in computer science at BHASVIC and I already have a GCSE at grade 9 in computer science.
+## I am most interested in cybersecurity and software engineering and I am looking at university courses for the former and apprenticeship offers for the latter.
+## I am skilled at algorithmic thinking and can help out others in a team with me.
 <!--
 **BHASVIC-judetrevis25/BHASVIC-judetrevis25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
